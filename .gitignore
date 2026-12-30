@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+frontend/dist/
+snapshots/
+npu_analytics.db
